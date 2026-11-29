@@ -7,8 +7,8 @@ works in QGIS 3 (Qt5) and QGIS 4 (Qt6).
 
 | | |
 |---|---|
-| **Plugin version** | 2.2.4 |
-| **MSPA version** | 2.4 (release 2.4.1) |
+| **Plugin version** | 2.2.5 |
+| **MSPA version** | 2.4 (release 2.4.2) |
 | **Host** | QGIS 3.16 or newer, and QGIS 4 |
 
 ## Supported platforms
@@ -27,8 +27,8 @@ administrator rights.
 
 ## Installation
 
-1. Download `MSPA-QGIS-2.2.4.zip` from the
-   [QGIS release](https://github.com/vogtpet/MSPA-plugins/releases/tag/qgis-v2.2.4)
+1. Download `MSPA-QGIS-2.2.5.zip` from the
+   [QGIS release](https://github.com/vogtpet/MSPA-plugins/releases/tag/qgis-v2.2.5)
    and verify it against `SHA256SUMS` if you wish.
 2. In QGIS open **Plugins → Manage and Install Plugins…**.
 3. Select **Install from ZIP**, choose the downloaded ZIP file and click
@@ -161,7 +161,7 @@ with **Install from ZIP**; the settings and the profile stay unchanged.
 
 ```sh
 cd qgis
-./scripts/fetch-resources.sh   # MSPA 2.4.1 binaries for all platforms, guide
+./scripts/fetch-resources.sh   # MSPA 2.4.2 binaries for all platforms, guide
 ./scripts/build-release.sh     # dist/MSPA-QGIS-<version>.zip + SHA256SUMS
 ```
 

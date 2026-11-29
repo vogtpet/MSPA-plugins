@@ -8,8 +8,8 @@ analysis is done by MSPA itself.
 
 | | |
 |---|---|
-| **Plugin version** | 2.2.14 |
-| **MSPA version** | 2.4 |
+| **Plugin version** | 2.2.15 |
+| **MSPA version** | 2.4 (release 2.4.2) |
 | **Host** | R ≥ 4.0 (64-bit), RStudio recommended |
 
 ## Supported platforms
@@ -40,7 +40,7 @@ from a clone cannot find `resources/`. If you cloned the repository, run
 `./scripts/fetch-binaries.sh` (see [Development](#development)) before
 starting the app.
 
-1. Download `RMSPA-2.2.14.zip` from the
+1. Download `RMSPA-2.2.15.zip` from the
    [releases page](https://github.com/vogtpet/MSPA-plugins/releases) and verify
    it against `SHA256SUMS` if you wish.
 2. Extract the archive. You get a folder `RMSPA` containing `app.R`,
@@ -187,7 +187,7 @@ the check manually with **Check for updates**; the last result is cached for
 offline use. The new version is downloaded
 from the GitHub release, verified to contain the announced version and
 unpacked **next to** the current installation, for example
-`RMSPA-2.2.14/`. Close RMSPA, start `app.R` from the new folder, and delete the
+`RMSPA-2.2.15/`. Close RMSPA, start `app.R` from the new folder, and delete the
 old folder once the new version works. The current installation is never
 modified by an update.
 
@@ -208,7 +208,7 @@ xattr -dr com.apple.quarantine /path/to/RMSPA
 ```
 
 Since RMSPA 2.2.8 the macOS ARM binary is built for **macOS 11 or later**
-(MSPA 2.4.1). The previous archive (2.2.7 and earlier) required macOS 27.
+(MSPA 2.4.2). The previous archive (2.2.7 and earlier) required macOS 27.
 
 **Windows: SmartScreen or antivirus warnings**
 The MSPA executable is not code signed. Verify the SHA-256 checksum of the
@@ -244,7 +244,7 @@ page for every archive and falls back to `www/MSPA_Guide.pdf` if the server is
 unavailable.
 
 The binaries are not stored in the repository; `fetch-binaries.sh` downloads
-the archives of the MSPA release named in `MSPA_RELEASE` (currently 2.4.1),
+the archives of the MSPA release named in `MSPA_RELEASE` (currently 2.4.2),
 verifies the upstream checksums and records the provenance in
 `resources/BINARIES.txt`. `MSPA_VERSION` is the engine version (2.4) that the
 startup check compares with the binary.

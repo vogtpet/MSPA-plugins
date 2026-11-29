@@ -4,6 +4,14 @@ RMSPA plugin versions follow [Semantic Versioning](https://semver.org/) and
 are independent of the MSPA version. The MSPA version wrapped by a release is
 stored in `MSPA_VERSION`.
 
+## [2.2.15] - 2026-11-29
+
+### Changed
+
+* Updated the bundled MSPA binaries to the optimized C build from
+  MSPAstandalone release **v2.4.2** (engine 2.4). The output is pixel-identical
+  to 2.4.1, with lower runtime and memory use.
+
 ## [2.2.14] - 2026-11-23
 
 ### Changed

@@ -6,8 +6,8 @@ wrapping the MSPA 2.4 command line tool from
 
 | | |
 |---|---|
-| **Plugin version** | 2.3.2 |
-| **MSPA version** | 2.4 (release 2.4.1) |
+| **Plugin version** | 2.3.3 |
+| **MSPA version** | 2.4 (release 2.4.2) |
 | **Host** | ArcGIS Pro or ArcGIS Desktop 10.3–10.9 (64-bit Windows) |
 
 ## Supported platform
@@ -17,8 +17,8 @@ Windows ARM they run under emulation and use the x86_64 MSPA executable.
 
 ## Installation
 
-1. Download `MSPA-ArcGIS-2.3.2.zip` from the
-   [ArcGIS release](https://github.com/vogtpet/MSPA-plugins/releases/tag/arcgis-v2.3.2)
+1. Download `MSPA-ArcGIS-2.3.3.zip` from the
+   [ArcGIS release](https://github.com/vogtpet/MSPA-plugins/releases/tag/arcgis-v2.3.3)
    and verify it against `SHA256SUMS` if you wish.
 2. Extract the archive to a **permanent** folder, for example
    `C:\Users\<user>\Documents\ArcGIS\MSPA-ArcGIS`. The `mspa` folder with
@@ -127,7 +127,7 @@ archive and extract it over the existing folder.
 
 ```sh
 cd arcgis
-./scripts/fetch-resources.sh   # MSPA 2.4.1 Windows binary and guide
+./scripts/fetch-resources.sh   # MSPA 2.4.2 Windows binary and guide
 ./scripts/build-release.sh     # dist/MSPA-ArcGIS-<version>.zip + SHA256SUMS
 ```
 

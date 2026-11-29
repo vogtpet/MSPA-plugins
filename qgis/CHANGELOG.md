@@ -5,6 +5,14 @@ and are independent of the MSPA version. The MSPA version wrapped by a release
 is stored in `MSPA_VERSION`; the binary release it is taken from is in
 `MSPA_RELEASE`.
 
+## [2.2.5] - 2026-11-29
+
+### Changed
+
+* Updated the bundled MSPA binaries to the optimized C build from
+  MSPAstandalone release **v2.4.2** (engine 2.4). Output is pixel-identical to
+  2.4.1; runtime and peak memory are lower.
+
 ## [2.2.4] - 2026-11-26
 
 ### Added

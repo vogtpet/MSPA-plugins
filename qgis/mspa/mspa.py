@@ -68,7 +68,7 @@ try:
 except ImportError:
     gdal = None
 
-PLUGIN_VERSION = "2.2.4"
+PLUGIN_VERSION = "2.2.5"
 
 # QFileDialog asks the platform icon theme for file icons, which can
 # abort QGIS on some Linux/GTK installations. Use a plain Qt picker there.
